@@ -1,1 +1,5 @@
 Welcome to the git-cc wiki!
+
+For any queries, please check out the gitcc Google group:
+
+http://groups.google.com/group/gitcc
